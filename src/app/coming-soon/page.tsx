@@ -44,7 +44,7 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "ExerciseGym",
   name: "EVOA: Evolution of Awareness",
-  description: siteConfig.description,
+  description: `Opening soon in Houston, Texas. ${siteConfig.description}`,
   url: siteUrl,
   image: `${siteUrl}/assets/Serene%20Pilates%20Studio%20with%20Arched%20Doorway%20(1).webp`,
   slogan: siteConfig.tagline,
