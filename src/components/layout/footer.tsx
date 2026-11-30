@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { siteConfig } from "@/lib/site";
 import { BrandLogo } from "@/components/ui/brand-logo";
+import { NewsletterForm } from "@/components/shared/newsletter-form";
 
 export function Footer() {
   return (
@@ -41,24 +41,7 @@ export function Footer() {
               <span className="block font-sans text-[11px] tracking-[0.24em] uppercase text-white/45 mb-2">
                 Newsletter
               </span>
-              <form
-                onSubmit={(e) => e.preventDefault()}
-                className="flex items-center border-b border-white/20 focus-within:border-white transition-colors duration-300 py-1 group"
-              >
-                <input
-                  type="email"
-                  required
-                  placeholder="Enter your email address"
-                  className="w-full bg-transparent py-2 text-[14px] text-white placeholder:text-white/35 focus:outline-none font-sans font-light"
-                />
-                <button
-                  type="submit"
-                  aria-label="Subscribe"
-                  className="flex h-8 w-8 shrink-0 items-center justify-center text-white/60 group-hover:text-white hover:text-spark-bright hover:translate-x-1 transition-all duration-200 cursor-pointer"
-                >
-                  <ArrowRight size={16} strokeWidth={1.5} />
-                </button>
-              </form>
+              <NewsletterForm />
             </div>
           </motion.div>
 

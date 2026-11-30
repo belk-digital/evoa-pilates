@@ -177,6 +177,19 @@
     max-width: 100%;
   }
 
+  /* Browsers paint autofilled fields with their own pale-blue background and dark text. That clashes with the site's own field
+     colours (the coming-soon email box is mint on dark green), so hold the field's real background and text colour instead.
+     The very long transition delay is what stops the browser's colour from ever being applied. */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-text-fill-color: currentColor;
+    caret-color: currentColor;
+    transition: background-color 600000s 0s, color 600000s 0s;
+  }
+
   /* A plain `grid` has one automatic column, and an automatic column grows to fit its widest unbreakable content (a nowrap button
      label, a long word). On a phone that made whole sections wider than the screen. Let the single column shrink instead. Any
      grid-cols-* utility still wins, because utilities are a later layer. */
